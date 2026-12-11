@@ -1,0 +1,30 @@
+{
+  "name": "Fuji Connect",
+  "identifier": "io.github.audiarmadhani.fuji-connect",
+  "subtitle": "Wi-Fi photo import for the Fujifilm X-A3",
+  "description": "Private AltStore source for Fuji Connect. New builds show up as updates in AltStore.",
+  "iconURL": "https://raw.githubusercontent.com/audiarmadhani/fuji-connect/main/icon.png",
+  "website": "https://github.com/audiarmadhani/fuji-connect",
+  "tintColor": "#3E6B57",
+  "apps": [
+    {
+      "name": "Fuji Connect",
+      "bundleIdentifier": "com.xa3import.app",
+      "developerName": "Audi",
+      "subtitle": "Import photos from your Fujifilm X-A3",
+      "localizedDescription": "Pulls photos and videos off a Fujifilm X-A3 over the camera's own Wi-Fi and saves them to Photos, and keeps a library of film simulation recipes you can send to the camera. Built on libfuji (MIT) and libpict (Apache-2.0).",
+      "iconURL": "https://raw.githubusercontent.com/audiarmadhani/fuji-connect/main/icon.png",
+      "tintColor": "#3E6B57",
+      "category": "photo-video",
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Connects to your Fujifilm camera over its Wi-Fi to download photos.",
+          "NSPhotoLibraryAddUsageDescription": "Saves the photos you import from your camera."
+        }
+      }
+    }
+  ],
+  "news": []
+}
