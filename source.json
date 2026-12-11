@@ -18,6 +18,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "4",
+          "date": "2026-12-12T00:27:25+07:00",
+          "localizedDescription": "Fixes the X-A3 connection hang: connects in browse-only mode, retries while the phone joins the camera's Wi-Fi, waits longer for the camera.",
+          "downloadURL": "https://github.com/audiarmadhani/fuji-connect/releases/download/v1.0.1-b4/FujiConnect-1.0.1-b4.ipa",
+          "size": 334488,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0",
           "buildVersion": "3",
           "date": "2026-12-12T00:23:23+07:00",
