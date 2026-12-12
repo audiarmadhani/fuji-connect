@@ -18,6 +18,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "6",
+          "date": "2026-12-12T09:39:03+07:00",
+          "localizedDescription": "Connects to the X-A3 in its browse mode (no more 'can't connect with this app'), with thumbnails and full-size downloads. Retries while the camera is still waking up.",
+          "downloadURL": "https://github.com/audiarmadhani/fuji-connect/releases/download/v1.0.2-b6/FujiConnect-1.0.2-b6.ipa",
+          "size": 334677,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "4",
           "date": "2026-12-12T00:27:25+07:00",
