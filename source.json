@@ -18,6 +18,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "11",
+          "date": "2026-12-13T20:19:09+07:00",
+          "localizedDescription": "Delete imported photos from the camera.",
+          "downloadURL": "https://github.com/audiarmadhani/fuji-connect/releases/download/v1.0.7-b11/FujiConnect-1.0.7-b11.ipa",
+          "size": 1266309,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "10",
           "date": "2026-12-13T15:55:49+07:00",
