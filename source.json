@@ -18,6 +18,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "1.0.6",
+          "buildVersion": "10",
+          "date": "2026-12-13T15:55:49+07:00",
+          "localizedDescription": "Newest photos first, and pick which days to import.",
+          "downloadURL": "https://github.com/audiarmadhani/fuji-connect/releases/download/v1.0.6-b10/FujiConnect-1.0.6-b10.ipa",
+          "size": 1251037,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.5",
           "buildVersion": "9",
           "date": "2026-12-13T15:48:04+07:00",
